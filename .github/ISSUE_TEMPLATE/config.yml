@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Domande e aiuto · Questions and help
+    url: https://github.com/gsisinna/liutora-web/discussions
+    about: La community risponde qui · Ask the community
+  - name: Guida · Guide
+    url: https://gsisinna.github.io/liutora-web/
+    about: FAQ e risoluzione problemi · FAQ and troubleshooting

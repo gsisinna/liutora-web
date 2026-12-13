@@ -1,0 +1,19 @@
+name: Segnala un problema · Report a bug
+description: Qualcosa non funziona in Liutora · Something does not work
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: { label: Versione · Version, description: Impostazioni → Informazioni · Settings → About, placeholder: 0.1.1 }
+    validations: { required: true }
+  - type: input
+    id: platform
+    attributes: { label: Dispositivo · Device, placeholder: Windows 11 / Android 15 / web }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: Cosa succede · What happens, description: "Passi per riprodurlo, cosa ti aspettavi · Steps, expected vs actual" }
+    validations: { required: true }
+  - type: textarea
+    id: extra
+    attributes: { label: Screenshot o altro · Screenshots or notes }
